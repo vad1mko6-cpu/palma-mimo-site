@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Кафе «Пальма» в Первоуральске — кофейня и семейное кафе на ул. Ватутина, 32. Актуальное меню с ценами, завтраки, десерты, бизнес-ланч, летняя веранда. Телефон +7 (922) 119-84-71." />
+  <meta name="theme-color" content="#0d2b1f" />
+  <title>Пальма — кафе и кофейня в Первоуральске · меню, цены, адрес</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Prata&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ============ ШАПКА ============ -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#top" class="logo">
+        <span class="logo__mark" aria-hidden="true">🌴</span>
+        <span class="logo__text">Пальма<small>coffee &amp; cafe</small></span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Навигация по сайту">
+        <a href="#menu">Меню</a>
+        <a href="#lunch">Бизнес-ланч</a>
+        <a href="#delivery">Доставка</a>
+        <a href="#atmosphere">Атмосфера</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+
+      <a href="tel:+79221198471" class="header__phone">
+        <span aria-hidden="true">📞</span> +7&nbsp;(922)&nbsp;119-84-71
+      </a>
+
+      <button class="burger" id="burger" aria-label="Открыть меню навигации" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ============ ПЕРВЫЙ ЭКРАН ============ -->
+    <section class="hero">
+      <div class="hero__bg" aria-hidden="true">
+        <img src="images/vk5.jpg" alt="" fetchpriority="high" />
+      </div>
+      <div class="hero__overlay" aria-hidden="true"></div>
+
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <p class="hero__eyebrow">Кофейня · семейное кафе · Первоуральск</p>
+
+          <h1 class="hero__title">Пальма</h1>
+
+          <p class="hero__tagline">Домашняя кухня, свежая выпечка и кофе на улице Ватутина</p>
+
+          <p class="hero__text">
+            Завтраки с 8:00, обеды, супы и пасты, авторские напитки и витрина
+            собственных десертов. Летняя веранда, тёплый интерьер и место для собаки —
+            приходите всей семьёй.
+          </p>
+
+          <div class="hero__actions">
+            <a href="#menu" class="btn btn--accent">Смотреть меню <span aria-hidden="true">↓</span></a>
+            <a href="tel:+79221198471" class="btn btn--ghost">Забронировать стол</a>
+          </div>
+
+          <ul class="hero__meta">
+            <li><strong>4,9</strong><span>рейтинг на Яндекс Картах</span></li>
+            <li><strong>335</strong><span>отзывов гостей</span></li>
+            <li><strong>1 000–2 000 ₽</strong><span>средний чек</span></li>
+          </ul>
+        </div>
+
+        <a href="#contacts" class="hero__card">
+          <span class="hero__card-icon" aria-hidden="true">📍</span>
+          <div>
+            <strong>ул. Ватутина, 32</strong>
+            <small>1-й этаж · вход со стороны улицы<br />Открыто до 21:00</small>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- ============ ПОЛОСА ПРЕИМУЩЕСТВ ============ -->
+    <section class="strip" aria-label="Особенности кафе">
+      <div class="container strip__inner">
+        <span>☀️ Летняя веранда</span>
+        <span>🥐 Завтраки 8:00–11:00</span>
+        <span>🐕 Можно с собакой</span>
+        <span>📶 Wi-Fi и парковка</span>
+        <span>🥡 Еда и кофе с собой</span>
+        <span>💳 Оплата картой и по QR</span>
+      </div>
+    </section>
+
+    <!-- ============ МЕНЮ ============ -->
+    <!-- ЦЕНЫ И ПОЗИЦИИ: согласовать с владельцем кафе (данные Яндекс.Карт и VK) -->
+    <section class="section menu" id="menu">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">Меню</p>
+          <h2 class="section__title">Всё на столе — сразу, без «скачать PDF»</h2>
+          <p class="section__lead">
+            Цены и состав указаны прямо на странице. Завтраки — с 8:00 до 11:00,
+            кухня работает до 20:30.
+          </p>
+        </div>
+
+        <div class="tabs" role="tablist" aria-label="Категории меню">
+          <button class="tab is-active" role="tab" aria-selected="true" data-tab="breakfast">Завтраки</button>
+          <button class="tab" role="tab" aria-selected="false" data-tab="hot">Горячее</button>
+          <button class="tab" role="tab" aria-selected="false" data-tab="drinks">Напитки</button>
+          <button class="tab" role="tab" aria-selected="false" data-tab="desserts">Десерты</button>
+        </div>
+
+        <!-- Завтраки -->
+        <div class="panel is-active" id="breakfast" role="tabpanel">
+          <div class="panel__grid">
+            <article class="dish">
+              <div class="dish__body">
+                <div class="dish__top"><h3>Сырники со сметаной</h3><span class="price">390 ₽</span></div>
+                <p class="dish__weight">250 г</p>
+                <p class="dish__desc">Творожные сырники, домашняя сметана, ягодный джем</p>
+              </div>
+            </article>
+
+            <article class="dish">
+              <div class="dish__body">
+                <div class="dish__top"><h3>Сэндвич с цыплёнком гриль</h3><span class="price">450 ₽</span></div>
+                <p class="dish__weight">280 г</p>
+                <p class="dish__desc">Цыплёнок гриль, салат, томаты, соус ранч</p>
+              </div>
+            </article>
+
+            <article class="dish">
+              <div class="dish__body">
+                <div class="dish__top"><h3>Авокадо-тост с яйцом</h3><span class="price">420 ₽</span></div>
+                <p class="dish__weight">220 г</p>
+                <p class="dish__desc">Хлеб на закваске, авокадо, яйцо пашот, микрозелень</p>
+              </div>
+            </article>
+
+            <article class="dish">
+              <div class="dish__body">
+                <div class="dish__top"><h3>Овсянка с ягодами</h3><span class="price">350 ₽</span></div>
+                <p class="dish__weight">300 г</p>
+                <p class="dish__desc">Овсяные хлопья, молоко, свежие ягоды, мёд</p>
+              </div>
+            </article>
+          </div>
+          <p class="panel__hint">🍳 Завтраки подаём каждый день с 8:00 до 11:00</p>
+        </div>
+
+        <!-- Горячее -->
+        <div class="panel" id="hot" role="tabpanel">
+          <div class="panel__grid">
+            <article class="dish dish--photo">
+              <img src="images/photo8.jpg" alt="Сырный суп с гренками" loading="lazy" />
+              <div class="dish__body">
+                <div class="dish__top"><h3>Сырный суп</h3><span class="price">390 ₽</span></div>
+                <p class="dish__weight">350 г</p>
+                <p class="dish__desc">Сливочный сырный бульон, гренки, зелень</p>
+              </div>
+            </article>
+
+            <article class="dish dish--photo">
+              <img src="images/vk6.jpg" alt="Курочка на гриле с овощами" loading="lazy" />
+              <div class="dish__body">
+                <div class="dish__top"><h3>Курочка на гриле</h3><span class="price">690 ₽</span></div>
+                <p class="dish__weight">400 г</p>
+                <p class="dish__desc">Курица на гриле, морковь на гриле, томаты, шпинат, соусы ранч и мятный</p>
+              </div>
+            </article>
+
+            <article class="dish dish--photo">
+              <img src="images/photo9.jpg" alt="Паста с говядиной" loading="lazy" />
+              <div class="dish__body">
+                <div class="dish__top"><h3>Паста с говядиной</h3><span class="price">640 ₽</span></div>
+                <p class="dish__weight">320 г</p>
+                <p class="dish__desc">Говядина, спагетти, шпинат, сливочный соус</p>
+              </div>
+            </article>
+
+            <article class="dish dish--photo">
+              <img src="images/photo6.jpg" alt="Креветки с картофелем" loading="lazy" />
+              <div class="dish__body">
+                <div class="dish__top"><h3>Креветки с картофелем</h3><span class="price">790 ₽</span></div>
+                <p class="dish__weight">350 г</p>
+                <p class="dish__desc">Креветки, запечённый картофель, яйцо, салат, соусы</p>
+              </div>
+            </article>
+
+            <article class="dish">
+              <div class="dish__body">
+                <div class="dish__top"><h3>Хачапури по-аджарски</h3><span class="price">360 ₽</span></div>
+                <p class="dish__weight">400 г</p>
+                <p class="dish__desc">Лодочка из печи с сыром и яйцом</p>
+              </div>
+            </article>
+
+            <article class="dish">
+              <div class="dish__body">
+                <div class="dish__top"><h3>Том Ям с креветками</h3><span class="price">590 ₽</span></div>
+                <p class="dish__weight">400 г</p>
+                <p class="dish__desc">Кокосовое молоко, креветки, грибы, лапша</p>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- Напитки -->
+        <div class="panel" id="drinks" role="tabpanel">
+          <div class="panel__grid">
+            <article class="dish dish--photo">
+              <img src="images/vk3.jpg" alt="Латте «Тыква»" loading="lazy" />
+              <div class="dish__body">
+                <div class="dish__top"><h3>Латте «Тыква»</h3><span class="price">320 ₽</span></div>
+                <p class="dish__weight">400 мл</p>
+                <p class="dish__desc">Эспрессо, молоко, тыквенный сироп, тыквенные семечки</p>
+              </div>
+            </article>
+
+            <article class="dish dish--photo">
+              <img src="images/vk2.jpg" alt="Матча «Тыква»" loading="lazy" />
+              <div class="dish__body">
+                <div class="dish__top"><h3>Матча «Тыква»</h3><span class="price">350 ₽</span></div>
+                <p class="dish__weight">400 мл</p>
+                <p class="dish__desc">Матча, тыква, зелёное яблоко, фисташки</p>
+              </div>
+            </article>
+
+            <article class="dish dish--photo">
+              <img src="images/vk1.jpg" alt="Пунш «Тыква — груша»" loading="lazy" />
+              <div class="dish__body">
+                <div class="dish__top"><h3>Пунш «Тыква — груша»</h3><span class="price">340 ₽</span></div>
+                <p class="dish__weight">400 мл</p>
+                <p class="dish__desc">Тыква, груша, взбитые сливки, карамель</p>
+              </div>
+            </article>
+
+            <article class="dish dish--photo">
+              <img src="images/vk4.jpg" alt="Чай «Тыква — клубника»" loading="lazy" />
+              <div class="dish__body">
+                <div class="dish__top"><h3>Чай «Тыква — клубника»</h3><span class="price">330 ₽</span></div>
+                <p class="dish__weight">400 мл</p>
+                <p class="dish__desc">Чай, тыква, клубника, молочная пена</p>
+              </div>
+            </article>
+
+            <article class="dish">
+              <div class="dish__body">
+                <div class="dish__top"><h3>Айс-ти лемонграсс — малина</h3><span class="price">320 ₽</span></div>
+                <p class="dish__weight">450 мл</p>
+                <p class="dish__desc">Лемонграсс, малина, лёд</p>
+              </div>
+            </article>
+
+            <article class="dish">
+              <div class="dish__body">
+                <div class="dish__top"><h3>Айс-ти грейпфрут — манго</h3><span class="price">320 ₽</span></div>
+                <p class="dish__weight">450 мл</p>
+                <p class="dish__desc">Грейпфрут, манго, лёд</p>
+              </div>
+            </article>
+
+            <article class="dish">
+              <div class="dish__body">
+                <div class="dish__top"><h3>Классический кофе</h3><span class="price">от 160 ₽</span></div>
+                <p class="dish__weight">30–400 мл</p>
+                <p class="dish__desc">Эспрессо, американо, капучино, латте, раф — с собой или в зале</p>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- Десерты -->
+        <div class="panel" id="desserts" role="tabpanel">
+          <div class="panel__grid">
+            <article class="dish dish--photo">
+              <img src="images/photo7.jpg" alt="Чизкейк «Манго»" loading="lazy" />
+              <div class="dish__body">
+                <div class="dish__top"><h3>Чизкейк «Манго»</h3><span class="price">390 ₽</span></div>
+                <p class="dish__weight">180 г</p>
+                <p class="dish__desc">Сливочный чизкейк, манговое покрытие, песочная основа</p>
+              </div>
+            </article>
+
+            <article class="dish dish--photo">
+              <img src="images/photo5.jpg" alt="Торт «Наполеон»" loading="lazy" />
+              <div class="dish__body">
+                <div class="dish__top"><h3>Наполеон</h3><span class="price">350 ₽</span></div>
+                <p class="dish__weight">200 г</p>
+                <p class="dish__desc">Слоёное тесто, заварной крем, орехи</p>
+              </div>
+            </article>
+
+            <article class="dish dish--photo">
+              <img src="images/photo10.jpg" alt="Слоёный десерт с апельсином" loading="lazy" />
+              <div class="dish__body">
+                <div class="dish__top"><h3>Слоёный десерт с апельсином</h3><span class="price">370 ₽</span></div>
+                <p class="dish__weight">180 г</p>
+                <p class="dish__desc">Слои бисквита, сливочный крем, апельсин</p>
+              </div>
+            </article>
+
+            <article class="dish dish--photo">
+              <img src="images/photo11.jpg" alt="Корпусной десерт" loading="lazy" />
+              <div class="dish__body">
+                <div class="dish__top"><h3>Корпусной десерт</h3><span class="price">390 ₽</span></div>
+                <p class="dish__weight">160 г</p>
+                <p class="dish__desc">Зеркальная глазурь, мусс, песочная основа — вкус меняется каждый день</p>
+              </div>
+            </article>
+          </div>
+          <p class="panel__hint">🍰 Ассортимент витрины меняется ежедневно — смотрите также в <a href="https://vk.ru/palmacoffee" target="_blank" rel="noopener">нашем ВКонтакте</a></p>
+        </div>
+
+        <p class="menu__note">
+          Цены ориентировочные и могут отличаться — актуальный прайс уточняйте по телефону
+          <a href="tel:+79221198471">+7 (922) 119-84-71</a>.
+        </p>
+      </div>
+    </section>
+
+    <!-- ============ БИЗНЕС-ЛАНЧ ============ -->
+    <!-- ПРОВЕРИТЬ С ВЛАДЕЛЬЦЕМ: факт наличия бизнес-ланча и цену «от 350 ₽» -->
+    <section class="lunch" id="lunch">
+      <div class="container lunch__inner">
+        <div class="lunch__text">
+          <p class="eyebrow eyebrow--light">Для тех, кто работает рядом</p>
+          <h2 class="lunch__title">Бизнес-ланч<br /><span>с 12:00 до 16:00</span></h2>
+          <p class="lunch__desc">
+            Суп, горячее и напиток в обеденный перерыв — быстро и недорого.
+            Состав меню дня уточняйте у администратора или по телефону.
+          </p>
+          <div class="lunch__actions">
+            <a href="tel:+79221198471" class="btn btn--accent">Узнать меню дня</a>
+            <a href="#delivery" class="btn btn--ghost">Заказать с собой</a>
+          </div>
+        </div>
+        <div class="lunch__price" aria-label="Цена от 350 рублей">
+          <span class="lunch__from">от</span>
+          <strong>350</strong>
+          <span class="lunch__rub">₽</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ДОСТАВКА И САМОВЫВОЗ ============ -->
+    <section class="section delivery" id="delivery">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">Самовывоз и доставка</p>
+          <h2 class="section__title">Заберите заказ по дороге домой</h2>
+          <p class="section__lead">
+            В кафе работает «еда навынос» и кофе с собой: соберём заказ к вашему приходу,
+            платить можно картой или по QR-коду.
+          </p>
+        </div>
+
+        <div class="delivery__grid">
+          <article class="dcard">
+            <span class="dcard__icon" aria-hidden="true">🥡</span>
+            <h3>Самовывоз</h3>
+            <p>Предзаказ по телефону, готовность — около 20 минут. Заберёте без очереди на ул. Ватутина, 32.</p>
+            <ul class="dcard__list">
+              <li>Минимальная сумма — не установлена</li>
+              <li>Оплата картой, наличными и по QR</li>
+              <li>Кофе и завтраки — включая дорогу</li>
+            </ul>
+            <a href="tel:+79221198471" class="btn btn--dark">Заказать самовывоз</a>
+          </article>
+
+          <article class="dcard">
+            <span class="dcard__icon" aria-hidden="true">🚗</span>
+            <h3>Доставка по городу</h3>
+            <p>Доставку по Первоуральсу уточняйте у администратора: зона, минимальная сумма и время в пути зависят от адреса.</p>
+            <ul class="dcard__list">
+              <li>Зона доставки — по договорённости</li>
+              <li>Время ожидания — от 40 минут</li>
+              <li>Быстрый заказ по телефону</li>
+            </ul>
+            <a href="tel:+79221198471" class="btn btn--dark">Позвонить и заказать</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ АТМОСФЕРА ============ -->
+    <section class="section atmosphere" id="atmosphere">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">Атмосфера</p>
+          <h2 class="section__title">Загляните внутрь до визита</h2>
+          <p class="section__lead">
+            Веранда под зонтом, светлый зал с деревянными столами и витрина с десертами —
+            подойдёт и для свидания, и для обеда с детьми, и для встречи с друзьями.
+          </p>
+        </div>
+
+        <div class="gallery">
+          <figure class="gallery__item gallery__item--tall">
+            <img src="images/photo11.jpg" alt="Стол в зале кафе Пальма: десерт и суп" loading="lazy" />
+            <figcaption>Зал за столиком</figcaption>
+          </figure>
+          <figure class="gallery__item">
+            <img src="images/photo1.jpg" alt="Летняя веранда кафе Пальма" loading="lazy" />
+            <figcaption>Летняя веранда</figcaption>
+          </figure>
+          <figure class="gallery__item">
+            <img src="images/photo12.jpg" alt="Вывеска кафе Palma Coffee &amp; Cafe" loading="lazy" />
+            <figcaption>Вывеска на фасаде</figcaption>
+          </figure>
+          <figure class="gallery__item">
+            <img src="images/photo2.jpg" alt="Вход в кафе Пальма с улицы Ватутина" loading="lazy" />
+            <figcaption>Вход со стороны улицы</figcaption>
+          </figure>
+          <figure class="gallery__item gallery__item--wide">
+            <img src="images/photo7.jpg" alt="Чай и чизкейк в кафе Пальма" loading="lazy" />
+            <figcaption>Чай и десерт</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ОТЗЫВЫ ============ -->
+    <section class="section reviews" id="reviews">
+      <div class="container">
+        <div class="section__head section__head--row">
+          <div>
+            <p class="eyebrow">Отзывы</p>
+            <h2 class="section__title">4,9 из 5 — голос 335 гостей</h2>
+          </div>
+          <a class="reviews__link" href="https://yandex.ru/maps/org/palma/128986225968/reviews/" target="_blank" rel="noopener">
+            Все отзывы на Яндекс Картах ↗
+          </a>
+        </div>
+
+        <div class="reviews__grid">
+          <article class="review">
+            <div class="review__stars" aria-label="Оценка 5 из 5">★★★★★</div>
+            <p>«Кафе “Пальма” Первоуральск — это восторг с первого посещения! Для нашего города это просто бомба. Пробовала многие блюда: хачапури, пиццы, салаты, десерты. Все ДОСТОЙНО. Десерты все божественные — по консистенции, по вкусу, по виду прям качественные и не приторно сладкие!»</p>
+            <footer><strong>Sts Kh</strong><span>Яндекс Карты · знаток города 4 уровня</span></footer>
+          </article>
+
+          <article class="review">
+            <div class="review__stars" aria-label="Оценка 5 из 5">★★★★★</div>
+            <p>«Приятное кафе с небольшим, но разнообразным меню. Супы, пасты, салаты, рис. Тортики и кофе с чаем. Можно на вынос. Всё вкусно. В городе видно, что место любят, народ есть всегда.»</p>
+            <footer><strong>Эльдар Багаутдинов</strong><span>Яндекс Карты · дегустатор 3 уровня</span></footer>
+          </article>
+
+          <article class="review">
+            <div class="review__stars" aria-label="Оценка 5 из 5">★★★★★</div>
+            <p>«Нахвалили место знакомые, сказали что только в кафе Пальма продают корпусные десерты. Выбрали время на выходных, приехали за десертом. Заказали два супа, смузи и корпусный десерт. Суп сырный вкусный. Само кафе для нашего города хорошее.»</p>
+            <footer><strong>Александра К.</strong><span>Яндекс Карты · знаток города 4 уровня</span></footer>
+          </article>
+        </div>
+
+        <div class="reviews__bars">
+          <div class="rbar"><span>Еда</span><i style="--w:89%"></i><b>89%</b></div>
+          <div class="rbar"><span>Атмосфера</span><i style="--w:99%"></i><b>99%</b></div>
+          <div class="rbar"><span>Интерьер</span><i style="--w:96%"></i><b>96%</b></div>
+          <div class="rbar"><span>Завтраки</span><i style="--w:90%"></i><b>90%</b></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ КОНТАКТЫ ============ -->
+    <section class="section contacts" id="contacts">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">Контакты и схема проезда</p>
+          <h2 class="section__title">Ждём вас в Пальме</h2>
+        </div>
+
+        <div class="contacts__grid">
+          <div class="contacts__info">
+            <div class="cbox">
+              <span class="cbox__icon" aria-hidden="true">📍</span>
+              <div>
+                <strong>Адрес</strong>
+                <p>г. Первоуральск, ул. Ватутина, 32<br /><small>1-й этаж, вход со стороны улицы</small></p>
+                <a class="cbox__link" href="https://yandex.ru/maps/org/palma/128986225968/?rtext=56.901381%7C59.942947" target="_blank" rel="noopener">Построить маршрут ↗</a>
+              </div>
+            </div>
+
+            <div class="cbox">
+              <span class="cbox__icon" aria-hidden="true">🕒</span>
+              <div>
+                <strong>График работы</strong>
+                <p>Пн–Пт: 8:00–21:00<br />Сб–Вс: 9:00–21:00<br /><small>Кухня до 20:30 · завтраки 8:00–11:00</small></p>
+                <p class="cbox__status" id="openStatus"></p>
+              </div>
+            </div>
+
+            <div class="cbox">
+              <span class="cbox__icon" aria-hidden="true">📞</span>
+              <div>
+                <strong>Телефон</strong>
+                <p><a href="tel:+79221198471" class="cbox__phone">+7 (922) 119-84-71</a></p>
+                <div class="socials">
+                  <a href="https://wa.me/79221198471" target="_blank" rel="noopener">WhatsApp</a>
+                  <a href="https://vk.ru/palmacoffee" target="_blank" rel="noopener">ВКонтакте</a>
+                  <a href="https://yandex.ru/maps/org/palma/128986225968/" target="_blank" rel="noopener">Яндекс Карты</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="cbox">
+              <span class="cbox__icon" aria-hidden="true">🚌</span>
+              <div>
+                <strong>Как добраться</strong>
+                <p>
+                  Остановка <b>ПКиО</b> — 79 м (4 минуты пешком).<br />
+                  Также рядом: Площадь Победы, Поликлиника, ТЦ «Строитель».<br />
+                  <small>Рядом есть парковка.</small>
+                </p>
+              </div>
+            </div>
+
+            <a href="tel:+79221198471" class="btn btn--accent btn--block">Позвонить и забронировать стол</a>
+          </div>
+
+          <div class="contacts__map" id="mapBox">
+            <img src="images/map-static.jpg" alt="Карта: кафе Пальма, ул. Ватутина, 32, Первоуральск" class="map__static" />
+            <iframe
+              class="map__iframe"
+              title="Кафе Пальма на карте Первоуральска"
+              src="https://yandex.ru/map-widget/v1/?ll=59.942947%2C56.901381&z=16&pt=59.942947,56.901381,pm2rdm"
+              width="100%" height="100%" frameborder="0" allowfullscreen="true" loading="lazy"></iframe>
+            <button class="map__toggle" id="mapToggle" type="button">Включить интерактивную карту</button>
+            <a class="map__link" href="https://yandex.ru/maps/org/palma/128986225968/" target="_blank" rel="noopener">Открыть в Яндекс Картах ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ ПОДВАЛ ============ -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="logo logo--footer">
+        <span class="logo__mark" aria-hidden="true">🌴</span>
+        <span class="logo__text">Пальма<small>coffee &amp; cafe</small></span>
+      </div>
+      <p>Первоуральск, ул. Ватутина, 32 · <a href="tel:+79221198471">+7 (922) 119-84-71</a></p>
+      <p class="footer__meta">
+        <a href="https://vk.ru/palmacoffee" target="_blank" rel="noopener">ВКонтакте</a>
+        <a href="https://yandex.ru/maps/org/palma/128986225968/" target="_blank" rel="noopener">Яндекс Карты</a>
+      </p>
+      <p class="footer__note">Сайт-концепт для кафе «Пальма» · 2026</p>
+    </div>
+  </footer>
+
+  <!-- Липкая панель действий на мобильных -->
+  <div class="dock" aria-label="Быстрые действия">
+    <a href="tel:+79221198471" class="dock__btn dock__btn--call">📞 Позвонить</a>
+    <a href="#menu" class="dock__btn">Меню</a>
+    <a href="https://wa.me/79221198471" target="_blank" rel="noopener" class="dock__btn">WhatsApp</a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
